@@ -2,6 +2,8 @@ Before -Natasha
 
 Proposal -Cody
 
+image::http://web.engr.oregonstate.edu/~hollidac/cs361/UMLCody.jpg[Proposal UML]
+
 Implementation - Charles
 
-image::http://web.engr.oregonstate.edu/~hollidac/cs361/UMLCharles.jpg[sad]
+image::http://web.engr.oregonstate.edu/~hollidac/cs361/UMLCharles.jpg[Implementation UML]
