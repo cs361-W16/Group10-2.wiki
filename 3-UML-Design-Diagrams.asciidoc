@@ -1,5 +1,5 @@
 Before -Natasha
-
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/120152977@N06/25115227666/in/dateposted-public/" title="IMG_0242"><img src="https://farm2.staticflickr.com/1668/25115227666_7d0c91fbc7_b.jpg" width="768" height="1024" alt="IMG_0242"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 Proposal -Cody
 
 image::http://web.engr.oregonstate.edu/~hollidac/cs361/UMLCody.jpg[Proposal UML]
